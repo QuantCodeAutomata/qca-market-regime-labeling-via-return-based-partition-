@@ -1,0 +1,18 @@
+{
+  "RB4": {
+    "acc_uplift_pct": 0.0,
+    "wF1_uplift_pct": 0.0
+  },
+  "RB6": {
+    "acc_uplift_pct": 0.0,
+    "wF1_uplift_pct": 0.0
+  },
+  "VB4": {
+    "acc_uplift_pct": 0.0,
+    "wF1_uplift_pct": 0.0
+  },
+  "VB6": {
+    "acc_uplift_pct": 0.0,
+    "wF1_uplift_pct": 0.0
+  }
+}
